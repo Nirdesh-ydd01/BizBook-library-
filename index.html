@@ -1,0 +1,101 @@
+
+<!DOCTYPE html>
+<html lang="hi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>BizBooks Library</title>
+
+<style>
+:root {
+  --bg:#f6f4ef;
+  --card:#fff;
+  --tx:#1f2430;
+  --mu:#6b7280;
+  --ac:#1d5c4d;
+  --ac2:#e9f3ef;
+  --bd:#e3e0d8;
+}
+
+* {
+  box-sizing:border-box;
+}
+
+body {
+  margin:0;
+  min-height:100vh;
+  background:var(--bg);
+  color:var(--tx);
+  font-family:Arial,sans-serif;
+}
+
+header {
+  background:var(--card);
+  padding:14px 20px;
+  border-bottom:1px solid var(--bd);
+}
+
+.top {
+  display:flex;
+  align-items:center;
+  justify-content:space-between;
+  flex-wrap:wrap;
+  gap:12px;
+}
+
+.logo {
+  font-weight:bold;
+  font-size:18px;
+  color:var(--ac);
+}
+
+nav {
+  display:flex;
+  gap:6px;
+}
+
+nav a {
+  padding:7px 13px;
+  text-decoration:none;
+  color:var(--mu);
+  border-radius:8px;
+}
+
+nav a.on {
+  background:var(--ac2);
+  color:var(--ac);
+}
+
+main {
+  padding:22px 28px 60px;
+}
+
+.card {
+  background:var(--card);
+  border:1px solid var(--bd);
+  border-radius:12px;
+  padding:16px;
+}
+
+button {
+  background:var(--ac);
+  color:white;
+  padding:9px 12px;
+  border:0;
+  border-radius:8px;
+  cursor:pointer;
+}
+
+input, select {
+  padding:9px 12px;
+  border:1px solid var(--bd);
+  border-radius:8px;
+}
+
+footer {
+  text-align:center;
+  padding:20px;
+  color:var(--mu);
+}
+</style>
+</head>
